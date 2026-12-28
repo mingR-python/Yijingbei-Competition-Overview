@@ -55,3 +55,13 @@
 ## 当前准备状态
 
 已克隆并阅读示例仓库的 README、参赛接口、Hybrid、LLM＋运筹、Delta 使用说明和场景索引。尚未完成本机依赖验证、完整仿真基准、强化学习训练、API 实测、报名或赛前连通性测试。这里记录的是赛事目标与准备计划，不代表已有策略成绩。
+
+## 仓库导航
+
+[比赛总览](比赛总览/README.md) · [分类资料与实验记录](比赛资料/README.md) · [官方示例版本](https://github.com/yijingbei/demo-of-Yijingbei-Competition-/tree/7151075cd61d047b7a528d47d562cb4dd841d527)
+
+官方示例以 Git 子模块引用。要同时下载示例代码，请使用：
+
+```sh
+git clone --recurse-submodules https://github.com/mingR-python/Yijingbei-Competition-Overview.git
+```
